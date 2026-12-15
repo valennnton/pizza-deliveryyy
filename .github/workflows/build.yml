@@ -1,4 +1,4 @@
-:name Build PIZZA.ELF
+name: Build PIZZA.ELF
 
 on:
   push:
